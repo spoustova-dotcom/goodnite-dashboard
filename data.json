@@ -1,25 +1,25 @@
 {
-  "scraped_at": "2026-11-23T16:56:17.955531Z",
+  "scraped_at": "2026-11-30T17:54:26.894437Z",
   "apartments": [
     {
       "name": "Enjoy Downtown 12 (SB12)",
       "url": "https://www.booking.com/hotel/cz/enjoy-downtown-boutique-apartments-12-by-goodnite-cz.cs.html",
       "score": 8.6,
       "score_cleanliness": 9.1,
-      "review_count": 484,
+      "review_count": 485,
       "error": null,
       "review_issues": [
-        "Hluk z vchodu budovy a zavírání dveří v různé denní dobu",
-        "Světlo ze schodiště a chodby svítí do ložnice",
-        "Parkování není poskytnuto, přestože je uvedeno v popisu",
-        "Měkké matrace",
-        "Drobné závady na vybavení (uvolněný držák sprchy, odpadávající mýdlo)"
+        "Hluk ze schodiště a vchodu budovy, zejména v nočních hodinách",
+        "Zvýšená hlučnost z restaurace pod ubytováním do půlnoci",
+        "Svítící světla na chodbě svítí do ložnice přes mlečné sklo",
+        "Velmi měkké matrace",
+        "Parkování není poskytnuto, přestože bylo v popisu uvedeno"
       ],
-      "review_summary": "Hlavními problémy jsou hlučnost z vchodu budovy a okolí, nedostatečné stínění světla na chodbě do pokoje a chybějící parkování navzdory popisu.",
+      "review_summary": "Hlavními problémy jsou hluk ze schodiště a vchodu, nekvalitní matrace, chybějící parkování a svítící světla na chodbě.",
       "issue_counts": {
         "Vůně": 0,
         "Čistota": 0,
-        "Hluk": 2,
+        "Hluk": 3,
         "Údržba/vybavení": 2,
         "Komunikace": 1,
         "Parkování": 1,
@@ -32,21 +32,21 @@
       "url": "https://www.booking.com/hotel/cz/enjoy-downtown-apartments.cs.html",
       "score": 9.2,
       "score_cleanliness": 9.5,
-      "review_count": 536,
+      "review_count": 533,
       "error": null,
       "review_issues": [
-        "Nevyhovující výhled - okna do dvora a do vnitrobloku",
-        "Stará dřevěná okna s nedostatečnou izolací zvuku a tepla",
-        "Hluk ze street a okolních zahrad, zvláště do 22:00",
-        "Absence vlastního parkování, vysoké parkovné v průchodech",
-        "Problematické nastavení vytápění, v některých pokojích chladno"
+        "Nevzhledný výhled do vnitrobloku, balkóny, zdi",
+        "Stará dřevěná okna s špatnou izolací zvuku a tepla",
+        "Hluk z okolních zahrádek a restaurací v centru",
+        "Chladné pokoje a obtížné nastavení termostatu",
+        "Chybí vlastní parkování, nutné platit parkovací domy"
       ],
-      "review_summary": "Ubytování trápí především špatný výhled do dvora, staré okna s nedostatečnou izolací, hluk ze streets/okolí a absence vlastního parkování.",
+      "review_summary": "Ubytování trápí především nevzhledný výhled do vnitrobloku, staré okna s špatnou izolací způsobující hluk z okolí a chlad, a absence vlastního parkování.",
       "issue_counts": {
         "Vůně": 0,
         "Čistota": 0,
         "Hluk": 2,
-        "Údržba/vybavení": 3,
+        "Údržba/vybavení": 2,
         "Komunikace": 0,
         "Parkování": 1,
         "Jiné": 1
@@ -58,16 +58,16 @@
       "url": "https://www.booking.com/hotel/cz/apartments-zelny-trh-brno.cs.html",
       "score": 9.1,
       "score_cleanliness": 9.4,
-      "review_count": 841,
+      "review_count": 844,
       "error": null,
       "review_issues": [
-        "Nestabilní postel a problém s těsněním sprchy",
-        "Hluk ze zvonů každých 15 minut",
-        "Nefunkční regulace klimatizace - nelze vypnout",
+        "Nestabilní postel a problemy s těsněním sprchového koutu",
+        "Hluk od zvonů každých 15 minut",
         "Omezené možnosti parkování",
+        "Nefunkční vypínání klimatizace",
         "Chybí myčka v kuchyni"
       ],
-      "review_summary": "Hlavní problémy se týkají údržby a vybavení apartmánu (nestabilní postel, těsnění sprchy, nefunkční klimatizace), hluku z zvonů a omezených možností parkování.",
+      "review_summary": "Hlavní problémy se týkají údržby a vybavení apartmánu (nestabilní postel, těsnění sprchy), hluku od zvonů, omezeného parkování a funkčnosti klimatizace.",
       "issue_counts": {
         "Vůně": 0,
         "Čistota": 0,
@@ -75,7 +75,7 @@
         "Údržba/vybavení": 3,
         "Komunikace": 0,
         "Parkování": 1,
-        "Jiné": 0
+        "Jiné": 1
       },
       "reviews_analyzed": 10
     },
@@ -84,15 +84,15 @@
       "url": "https://www.booking.com/hotel/cz/president-mezonet-apartment-brno.cs.html",
       "score": 8.8,
       "score_cleanliness": 9.1,
-      "review_count": 412,
+      "review_count": 416,
       "error": null,
       "review_issues": [
-        "Hluk ze zvonů radnice celonocně, zvlášť s otevřeným oknem",
-        "Nefungující zásobník na led u ledničky",
-        "Interier vykazuje známky věku a používání",
-        "Komplikace s doručením emailu s instrukcemi k check-inu"
+        "Celonoční zvonění zvonů z radnice ruší spánek",
+        "Nefunkční zásobník na led u ledničky",
+        "Viditelné stopy opotřebení na interiéru",
+        "Pozdě doručené instruktážní emaily na check-in"
       ],
-      "review_summary": "Ubytování má minimální problémy. Hlavní negativa jsou celonoční zvuk zvonů z radnice a nefungující zásobník na led u ledničky. Drobné komplikace s check-inem byly rychle vyřešeny.",
+      "review_summary": "Hlavními problémy jsou noční hluk ze zvonů radnice a nefunkční zásobník na led v ledničce. Apartmán také vykazuje známky opotřebení.",
       "issue_counts": {
         "Vůně": 0,
         "Čistota": 0,
@@ -100,7 +100,7 @@
         "Údržba/vybavení": 2,
         "Komunikace": 1,
         "Parkování": 0,
-        "Jiné": 0
+        "Jiné": 1
       },
       "reviews_analyzed": 10
     },
@@ -109,15 +109,15 @@
       "url": "https://www.booking.com/hotel/cz/coco-chanel-boutique-apartment.cs.html",
       "score": 9.2,
       "score_cleanliness": 9.4,
-      "review_count": 164,
+      "review_count": 162,
       "error": null,
       "review_issues": [
         "Chybí nádobí v kuchyni",
-        "Nepohodlná rozkládací sedačka",
-        "3. patro bez výtahu",
-        "Chybí velké zrcadlo"
+        "Nepohodlné spaní na rozkládací sedačce",
+        "Třetí patro bez výtahu",
+        "Nedostatek zrcadel"
       ],
-      "review_summary": "Hlavní problémy se týkají nedostatečného vybavení kuchyně, nepohodlného spaní na rozkládací sedačce a absence výtahu na 3. patře.",
+      "review_summary": "Ubytování postrádá některé vybavení v kuchyni, spaní na rozkládací sedačce je nepohodlné a chybí zde výtah na třetí patro. Nedostává se také zrcadel.",
       "issue_counts": {
         "Vůně": 0,
         "Čistota": 0,
@@ -137,38 +137,39 @@
       "review_count": 18,
       "error": null,
       "review_issues": [
-        "Zablokovaný přístup - host se nemohl dostat do bytu, zůstal na ulici v noci s rodinou",
-        "Bez komunikace - majitel přestal odpovídat po zaplacení, zmizel na několik dní",
-        "Výtahy jsou vypínány v určitých hodinách - hosté museli nést zavazadla po schodech",
-        "Chybějící záchrana od Booking.com - platforma odmítla refundovat peníze"
+        "Výtahy vypínány v určitých hodinách - nutnost nošení zavazadel do schodů",
+        "Majitel neodpovídá na zprávy, emaily a telefony po rezervaci",
+        "Klíče nedostupné v přijaté dobu - hosté pozůstali na ulici",
+        "Podezření na podvod - majitel se stal nedostupný po převodu peněz",
+        "Booking.com nezajistil vrácení peněz"
       ],
-      "review_summary": "Majitel se chová jako scammerem - nepřipustil hosty do bytu, nekomunikuje a Booking.com není schopen pomoci. V budově se také nefunkčně vypínají výtahy.",
+      "review_summary": "Apartment má závažné problémy s dostupností a komunikací. Výtahy jsou vypínány v určitých hodinách a majitel neodpovídá na kontakt, což vedlo k nemožnosti ubytování.",
       "issue_counts": {
         "Vůně": 0,
         "Čistota": 0,
         "Hluk": 0,
         "Údržba/vybavení": 1,
-        "Komunikace": 2,
+        "Komunikace": 4,
         "Parkování": 0,
         "Jiné": 1
       },
-      "reviews_analyzed": 10
+      "reviews_analyzed": 6
     },
     {
       "name": "Great Chill (Králova 11)",
       "url": "https://www.booking.com/hotel/cz/boutique-chill-apartments-br-no-11.cs.html",
       "score": 8.0,
-      "score_cleanliness": 8.6,
-      "review_count": 427,
+      "score_cleanliness": 8.5,
+      "review_count": 431,
       "error": null,
       "review_issues": [
-        "Nefunkční přístupové kódy a problémy se vstupem do objektu",
-        "Plíseň v koupelně, protékající umyvadlo, špatný stav sanitárií",
-        "Prakticky žádné větrání a malá okna, vysoká vlhkost v pokoji",
-        "Nedostatečná zvuková izolace, hluk od sousedů",
-        "Opotřebené vybavení, stísněný prostor, zažloutlé ručníky"
+        "Nefunkční přístupový systém - kódy nefungovaly, vyžadovalo více pokusů",
+        "Plíseň v koupelně, zatékající umyvadlo, špatná údržba",
+        "Nedostatečné větrání a světlo - malá okna, tmavé pokoje",
+        "Zhoršená kvalita vybavení - proležená matrace, zažloutlé ručníky, zaprášená čistička",
+        "Nízké hlukové izolace - hluk od sousedů, obzvláště v noci"
       ],
-      "review_summary": "Ubytování trápí systémové problémy se vstupem, špatný stav koupelny s plísní, nedostatečné větrání a zvuková izolace.",
+      "review_summary": "Hlavními problémy jsou nefunkční přístupový systém, špatný stav pokojů (plíseň, zatékající umyvadlo, opotřebené matrace) a nedostatečné větrání s nízkými/těžko otvíratelnými okny.",
       "issue_counts": {
         "Vůně": 0,
         "Čistota": 1,
@@ -176,7 +177,7 @@
         "Údržba/vybavení": 2,
         "Komunikace": 1,
         "Parkování": 0,
-        "Jiné": 0
+        "Jiné": 1
       },
       "reviews_analyzed": 10
     },
@@ -188,21 +189,21 @@
       "review_count": 316,
       "error": null,
       "review_issues": [
-        "Silný hluk z ulice, nelze větrat",
-        "Chybí informace, že koupelna a kuchyně jsou sdílené",
-        "Vysoké teploty, chybí klimatizace",
-        "Velmi tenké peřiny, v noci zima",
-        "Chybí vybavení (konev na čaj, french press, lampička)"
+        "Hluk z ulice - nebylo slyšet vlastního slova",
+        "Nedostatečné větrání a vysoká teplota v pokoji",
+        "Tenké peřiny - v noci byla zima",
+        "Chybí informace o sdílené koupelně a kuchyni",
+        "Chybí klimatizace a vybavení (konev, french press, lampička)"
       ],
-      "review_summary": "Hlavními problémy jsou vysoká hlučnost ze silnice, nedostatečná klimatizace a absence informace o sdíleném sociálním zařízení. Hosté si také stěžují na tenké peřiny a chybějící vybavení.",
+      "review_summary": "Hlavními problémy jsou vysoký hluk z ulice, nedostatečné větrání a vybavení, který způsobuje horko. Také chybí jasná komunikace o sdílených prostorech a nedostatečné topení v noci.",
       "issue_counts": {
         "Vůně": 0,
         "Čistota": 0,
         "Hluk": 1,
         "Údržba/vybavení": 3,
         "Komunikace": 1,
-        "Parkování": 0,
-        "Jiné": 1
+        "Parkování": 1,
+        "Jiné": 0
       },
       "reviews_analyzed": 4
     },
@@ -214,18 +215,18 @@
       "review_count": 115,
       "error": null,
       "review_issues": [
-        "Chybějící výtah do 4. patra, obtížný přístup s kufry",
-        "Nefunkční či znečištěné WC (zápach, netěsnosti)",
-        "Porušené vybavení: utržená baterie na vaně, rozbitá sprchová hadice, neuvolněná myčka",
-        "Nedostatečné vybavení: jen jeden klíč pro více osob, chybějící utěrky a mýdla",
-        "Nebezpečné podmínky: neoznačený schod, problematické parkování"
+        "Chybějící výtah do 4. patra, problematické pro osoby s kufry nebo těhotné",
+        "Nefunkční sanitární zařízení (protékající WC, rozbitá sprchová hadice, nepříjemná vůně)",
+        "Porušené a chybějící vybavení (utržená baterie, neznačený schod, uvolněná myčka)",
+        "Zbytečně komplikovaný check-in se zpožděnou předání kódu",
+        "Nedostatek základního vybavení (jeden klíč pro 4 osoby, chybějící mýdla a utěrky)"
       ],
-      "review_summary": "Ubytování trpí závažnými problémy s údržbou a vybavením, zejména chybějícím výtahem do 4. patra, nefunkčním sociálním zařízením a nedostatečným počtem klíčů. Hosté si také stěžují na nepraktické podmínky check-inu a problématické parkování.",
+      "review_summary": "Ubytování trápí závažné problémy s údržbou a vybavením, zejména chybějící výtah do 4. patra, nefunkční sanitární zařízení a porušené vybavení. Komunikace při check-inu je zbytečně komplikovaná.",
       "issue_counts": {
-        "Vůně": 1,
+        "Vůnje": 1,
         "Čistota": 1,
         "Hluk": 0,
-        "Údržba/vybavení": 4,
+        "Údržba/vybavení": 3,
         "Komunikace": 1,
         "Parkování": 1,
         "Jiné": 0
@@ -237,22 +238,22 @@
       "url": "https://www.booking.com/hotel/cz/expo-living-33.cs.html",
       "score": 8.5,
       "score_cleanliness": 9.0,
-      "review_count": 1162,
+      "review_count": 1153,
       "error": null,
       "review_issues": [
-        "Hluk od ostatních hostů do pozdních nočních hodin a ranní stavební práce",
-        "Špatná a pozdní komunikace, nejasné instrukce pro vstup",
-        "Malé pokoje, těsné ubytování pro více osob",
-        "Nefunkční zařízení (televize, minilednička, stropní světlo)",
-        "Nízká čistota pokojů (ponožky z minulé návštěvy)"
+        "Hluk od ostatních ubytovaných do pozdních nočních hodin",
+        "Nefunkční vybavení (minilednička, televize) a rozbitá světla",
+        "Malý a těsný pokoj pro více osob",
+        "Špatná komunikace a nejasné instrukce k přístupu",
+        "Nízká čistota (ponožky v pokoji z předchozí návštěvy)"
       ],
-      "review_summary": "Hlavními problémy jsou hlučné noční hodiny a stavební práce ranní, špatná komunikace a nejasné instrukce, malé a těsné pokoje, nefunkční vybavení a vysoká cena bez snídaně.",
+      "review_summary": "Hlavní problémy jsou hlučné sousedé v nočních hodinách, nefunkční vybavení (minilednička, televize), malý prostor pokoje a špatná komunikace od majitele. Ubytování není čisté a je drahé vzhledem k chybějící snídani.",
       "issue_counts": {
         "Vůně": 0,
         "Čistota": 1,
-        "Hluk": 2,
-        "Údržba/vybavení": 3,
-        "Komunikace": 2,
+        "Hluk": 1,
+        "Údržba/vybavení": 2,
+        "Komunikace": 1,
         "Parkování": 0,
         "Jiné": 1
       },
@@ -263,16 +264,16 @@
       "url": "https://www.booking.com/hotel/cz/veletrzni-boutique-apartments.cs.html",
       "score": 7.8,
       "score_cleanliness": 8.6,
-      "review_count": 612,
+      "review_count": 613,
       "error": null,
       "review_issues": [
-        "Nedostatečná informace o sdíleném bydlení v panelovém domě již při rezervaci",
-        "Hluk a rušení spánku od ostatních ubytovaných",
-        "Chybí privátní prostory pro osobní hygienu (sdílená koupelna, WC, kuchyňka)",
-        "Slabá komunikace a nereagující personál při řešení problémů",
-        "Neuvádění klíčových informací o ubytování (rozprostření do více bytů, cizí osoby)"
+        "Nedostatečně jasné informace o sdíleném bydlení (sdílená koupelna, WC, kuchyňka) uvedené až po objednávce",
+        "Hluk a rušení od spoluobyvatel, který znemožnil spaní",
+        "Chybějící vybavení na pokoji (zrcadlo, stolek se židlí)",
+        "Klíče k vyzvednutí 5 minut chůze od ubytování",
+        "Špatný přístup personálu při řešení problémů (zapomenuté věci bez zpětné vazby)"
       ],
-      "review_summary": "Hlavní problémy jsou nedostatečně jasné informace o sdíleném ubytování před rezervací a hluk od ostatních ubytovaných. Hostům chybí privátní prostory a personál nereaguje na problémy.",
+      "review_summary": "Hlavní problémy jsou nedostatečná informovanost o sdíleném charakteru ubytování a hluk od spoluobyvatel, který znemožnil spaní.",
       "issue_counts": {
         "Vůně": 0,
         "Čistota": 1,
@@ -280,7 +281,7 @@
         "Údržba/vybavení": 1,
         "Komunikace": 2,
         "Parkování": 0,
-        "Jiné": 1
+        "Jiné": 0
       },
       "reviews_analyzed": 10
     },
@@ -288,21 +289,20 @@
       "name": "Botanica by Goodnite",
       "url": "https://www.booking.com/hotel/cz/botanica-by-goodnite-cz.cs.html",
       "score": 8.7,
-      "score_cleanliness": 9.1,
-      "review_count": 1317,
+      "score_cleanliness": 9.2,
+      "review_count": 1333,
       "error": null,
       "review_issues": [
-        "Hluk z chodby u pokojů při vchodu",
-        "Absence českých TV programů",
-        "Chybějící výtah v ubytování",
-        "Nedostatečná informace o bezplatném minibaru"
+        "Hluk z chodby a vchodu",
+        "Chybějící české TV programy",
+        "Nejasná komunikace o bezplatném minibaru"
       ],
-      "review_summary": "Hlavními problémy jsou hluk z chodby, absence českých TV programů a chybějící výtah. Menší problém představuje nedostatek informací o bezplatném vybavení minibaru.",
+      "review_summary": "Hlavními problémy byly hluk z chodby a nedostatečná informace o bezplatném minibaru. Také chyběla možnost českých TV programů.",
       "issue_counts": {
         "Vůně": 0,
         "Čistota": 0,
         "Hluk": 1,
-        "Údržba/vybavení": 3,
+        "Údržba/vybavení": 2,
         "Komunikace": 1,
         "Parkování": 0,
         "Jiné": 0
@@ -313,17 +313,17 @@
       "name": "Riverside by Goodnite",
       "url": "https://www.booking.com/hotel/cz/riverside-by-goodnite.cs.html",
       "score": 8.5,
-      "score_cleanliness": 9.1,
-      "review_count": 1939,
+      "score_cleanliness": 9.0,
+      "review_count": 1954,
       "error": null,
       "review_issues": [
-        "Toaleta na chodbě, často odděleně od koupelny",
-        "Velmi malý pokoj a koupelna",
-        "Chybí věšáky a místo pro zavazadla",
-        "Neregulovaný radiátor v pokoji",
+        "Velmi malý pokoj a koupelna, nevhodný pro více zavazadel",
+        "Toaleta na chodbě oddělená od koupelny",
+        "Nedostatek věšáků na oblečení a kabáty",
+        "Neregulovaný radiátor umístěný vedle postele",
         "Drobné problémy s čistotou (chlupy na peřině)"
       ],
-      "review_summary": "Hlavními problémy jsou extrémně malé pokoje a koupelny, umístění toalety mimo pokoj na chodbě (často odděleně od koupelny) a nedostatečné vybavení pro uskladnění zavazadel a oděvů.",
+      "review_summary": "Hosté si stěžují především na velmi malý pokoj a koupelnu, nepohodlné umístění toalety na chodbě oddělené od koupelny, nedostatek místa na zavěšení oděvů a nedostatečné vybavení.",
       "issue_counts": {
         "Vůně": 0,
         "Čistota": 1,
@@ -340,22 +340,22 @@
       "url": "https://www.booking.com/hotel/cz/penzion-u-libusky-29-brno-living-cz.cs.html",
       "score": 8.0,
       "score_cleanliness": 8.5,
-      "review_count": 1670,
+      "review_count": 1662,
       "error": null,
       "review_issues": [
-        "Hluk ze sousedních pokojů, z ulice a kostela znemožňuje klidný spánek",
-        "Velmi tenké stěny, vše je jasně slyšet",
-        "Nefunkční či špatně nastavená televize",
-        "Protékající vana v koupelně",
-        "Počáteční chlad v pokoji, nutnost topit"
+        "Vysoká hlučnost - tenké stěny, chrápání ze sousedního pokoje, rušná silnice, kostel odbíjející od 5 ráno",
+        "Hluk z okolí - dupání z bytu nad pokojem až do 11 večer a od 6 ráno",
+        "Nefunkční vybavení - protékající špunt do vany, chybí varná konvice",
+        "Příkré schody v apartmánu - nevhodné pro malé děti a starší osoby",
+        "Pokoj obtížně větratelný - nelze otevřít okna kvůli hluku z ulice"
       ],
-      "review_summary": "Penzion trápí především hlukové problémy (dupání sousedů, silnice, zvony kostela) a technické závady. Stěny jsou tenké a topení funguje jen po aktivaci.",
+      "review_summary": "Penzion trápí vooral vysoká hlučnost z okolí a sousedství spolu s problémy údržby vybavení. Tenké stěny a nepříznivá poloha (rušná silnice, kostel) znehodnocují jinak pěkné ubytování.",
       "issue_counts": {
         "Vůně": 0,
         "Čistota": 0,
         "Hluk": 3,
-        "Údržba/vybavení": 3,
-        "Komunikace": 1,
+        "Údržba/vybavení": 2,
+        "Komunikace": 0,
         "Parkování": 0,
         "Jiné": 1
       },
@@ -365,23 +365,24 @@
       "name": "Sky Apartments Vlhká",
       "url": "https://www.booking.com/hotel/cz/modern-panorama-residence.cs.html",
       "score": 8.8,
-      "score_cleanliness": 8.9,
-      "review_count": 25,
+      "score_cleanliness": 9.0,
+      "review_count": 27,
       "error": null,
       "review_issues": [
-        "Nedostatečné vybavení kuchyně (chybí větší hrnce, pánve, nádobí)",
-        "Problematické parkování a jeho vysoká cena",
-        "Složitý systém vyzvednutí klíčů a zvláštní zámek dveří",
-        "Méně centrální lokalita, chybí blízkost centra"
+        "Chybí základní kuchyňské náčiní (hrnek, panvica, větší hrnec)",
+        "Komplikovaný a nejasný způsob vyzvednutí klíčů",
+        "Chybí kávové kapsle k přiloženému kávovaru",
+        "Lokalita není centrální, hůře se orientuje",
+        "Dlouhá doba vystavení faktury (měsíc)"
       ],
-      "review_summary": "Hlavními problémy jsou nedostatečné vybavení kuchyně (chybí hrnce, pánve), obtížné parkování v okolí a komplikovaný systém vyzvednutí klíčů. Lokalita není ideálně centrální.",
+      "review_summary": "Hlavní problémy se týkají nedostatečného vybavení kuchyně, zejména chybějících hrnků a nádobí, a nejasného procesu vyzvednutí klíčů. Hosté si také stěžují na suboptimální lokalitu a administrativní problémy.",
       "issue_counts": {
         "Vůně": 0,
         "Čistota": 0,
         "Hluk": 0,
         "Údržba/vybavení": 3,
         "Komunikace": 1,
-        "Parkování": 2,
+        "Parkování": 0,
         "Jiné": 1
       },
       "reviews_analyzed": 10
@@ -11818,6 +11819,382 @@
           "review_summary": "Hlavními problémy jsou nedostatečné vybavení kuchyně (chybí hrnce, pánve), obtížné parkování v okolí a komplikovaný systém vyzvednutí klíčů. Lokalita není ideálně centrální."
         }
       ]
+    },
+    {
+      "scraped_at": "2026-11-30T17:54:26.894437Z",
+      "apartments": [
+        {
+          "name": "Enjoy Downtown 12 (SB12)",
+          "url": "https://www.booking.com/hotel/cz/enjoy-downtown-boutique-apartments-12-by-goodnite-cz.cs.html",
+          "score": 8.6,
+          "score_cleanliness": 9.1,
+          "review_count": 485,
+          "error": null,
+          "review_issues": [
+            "Hluk ze schodiště a vchodu budovy, zejména v nočních hodinách",
+            "Zvýšená hlučnost z restaurace pod ubytováním do půlnoci",
+            "Svítící světla na chodbě svítí do ložnice přes mlečné sklo",
+            "Velmi měkké matrace",
+            "Parkování není poskytnuto, přestože bylo v popisu uvedeno"
+          ],
+          "issue_counts": {
+            "Vůně": 0,
+            "Čistota": 0,
+            "Hluk": 3,
+            "Údržba/vybavení": 2,
+            "Komunikace": 1,
+            "Parkování": 1,
+            "Jiné": 0
+          },
+          "review_summary": "Hlavními problémy jsou hluk ze schodiště a vchodu, nekvalitní matrace, chybějící parkování a svítící světla na chodbě."
+        },
+        {
+          "name": "Enjoy Downtown 13 (SB13)",
+          "url": "https://www.booking.com/hotel/cz/enjoy-downtown-apartments.cs.html",
+          "score": 9.2,
+          "score_cleanliness": 9.5,
+          "review_count": 533,
+          "error": null,
+          "review_issues": [
+            "Nevzhledný výhled do vnitrobloku, balkóny, zdi",
+            "Stará dřevěná okna s špatnou izolací zvuku a tepla",
+            "Hluk z okolních zahrádek a restaurací v centru",
+            "Chladné pokoje a obtížné nastavení termostatu",
+            "Chybí vlastní parkování, nutné platit parkovací domy"
+          ],
+          "issue_counts": {
+            "Vůně": 0,
+            "Čistota": 0,
+            "Hluk": 2,
+            "Údržba/vybavení": 2,
+            "Komunikace": 0,
+            "Parkování": 1,
+            "Jiné": 1
+          },
+          "review_summary": "Ubytování trápí především nevzhledný výhled do vnitrobloku, staré okna s špatnou izolací způsobující hluk z okolí a chlad, a absence vlastního parkování."
+        },
+        {
+          "name": "Enjoy Downtown – Zelný trh",
+          "url": "https://www.booking.com/hotel/cz/apartments-zelny-trh-brno.cs.html",
+          "score": 9.1,
+          "score_cleanliness": 9.4,
+          "review_count": 844,
+          "error": null,
+          "review_issues": [
+            "Nestabilní postel a problemy s těsněním sprchového koutu",
+            "Hluk od zvonů každých 15 minut",
+            "Omezené možnosti parkování",
+            "Nefunkční vypínání klimatizace",
+            "Chybí myčka v kuchyni"
+          ],
+          "issue_counts": {
+            "Vůně": 0,
+            "Čistota": 0,
+            "Hluk": 1,
+            "Údržba/vybavení": 3,
+            "Komunikace": 0,
+            "Parkování": 1,
+            "Jiné": 1
+          },
+          "review_summary": "Hlavní problémy se týkají údržby a vybavení apartmánu (nestabilní postel, těsnění sprchy), hluku od zvonů, omezeného parkování a funkčnosti klimatizace."
+        },
+        {
+          "name": "Prezidentský mezonet",
+          "url": "https://www.booking.com/hotel/cz/president-mezonet-apartment-brno.cs.html",
+          "score": 8.8,
+          "score_cleanliness": 9.1,
+          "review_count": 416,
+          "error": null,
+          "review_issues": [
+            "Celonoční zvonění zvonů z radnice ruší spánek",
+            "Nefunkční zásobník na led u ledničky",
+            "Viditelné stopy opotřebení na interiéru",
+            "Pozdě doručené instruktážní emaily na check-in"
+          ],
+          "issue_counts": {
+            "Vůně": 0,
+            "Čistota": 0,
+            "Hluk": 1,
+            "Údržba/vybavení": 2,
+            "Komunikace": 1,
+            "Parkování": 0,
+            "Jiné": 1
+          },
+          "review_summary": "Hlavními problémy jsou noční hluk ze zvonů radnice a nefunkční zásobník na led v ledničce. Apartmán také vykazuje známky opotřebení."
+        },
+        {
+          "name": "Coco Chanel Boutique",
+          "url": "https://www.booking.com/hotel/cz/coco-chanel-boutique-apartment.cs.html",
+          "score": 9.2,
+          "score_cleanliness": 9.4,
+          "review_count": 162,
+          "error": null,
+          "review_issues": [
+            "Chybí nádobí v kuchyni",
+            "Nepohodlné spaní na rozkládací sedačce",
+            "Třetí patro bez výtahu",
+            "Nedostatek zrcadel"
+          ],
+          "issue_counts": {
+            "Vůně": 0,
+            "Čistota": 0,
+            "Hluk": 0,
+            "Údržba/vybavení": 4,
+            "Komunikace": 0,
+            "Parkování": 0,
+            "Jiné": 0
+          },
+          "review_summary": "Ubytování postrádá některé vybavení v kuchyni, spaní na rozkládací sedačce je nepohodlné a chybí zde výtah na třetí patro. Nedostává se také zrcadel."
+        },
+        {
+          "name": "Panorama Apartment",
+          "url": "https://www.booking.com/hotel/cz/panorama-apartment-by-goodnite-cz.cs.html",
+          "score": 9.3,
+          "score_cleanliness": 9.6,
+          "review_count": 18,
+          "error": null,
+          "review_issues": [
+            "Výtahy vypínány v určitých hodinách - nutnost nošení zavazadel do schodů",
+            "Majitel neodpovídá na zprávy, emaily a telefony po rezervaci",
+            "Klíče nedostupné v přijaté dobu - hosté pozůstali na ulici",
+            "Podezření na podvod - majitel se stal nedostupný po převodu peněz",
+            "Booking.com nezajistil vrácení peněz"
+          ],
+          "issue_counts": {
+            "Vůně": 0,
+            "Čistota": 0,
+            "Hluk": 0,
+            "Údržba/vybavení": 1,
+            "Komunikace": 4,
+            "Parkování": 0,
+            "Jiné": 1
+          },
+          "review_summary": "Apartment má závažné problémy s dostupností a komunikací. Výtahy jsou vypínány v určitých hodinách a majitel neodpovídá na kontakt, což vedlo k nemožnosti ubytování."
+        },
+        {
+          "name": "Great Chill (Králova 11)",
+          "url": "https://www.booking.com/hotel/cz/boutique-chill-apartments-br-no-11.cs.html",
+          "score": 8.0,
+          "score_cleanliness": 8.5,
+          "review_count": 431,
+          "error": null,
+          "review_issues": [
+            "Nefunkční přístupový systém - kódy nefungovaly, vyžadovalo více pokusů",
+            "Plíseň v koupelně, zatékající umyvadlo, špatná údržba",
+            "Nedostatečné větrání a světlo - malá okna, tmavé pokoje",
+            "Zhoršená kvalita vybavení - proležená matrace, zažloutlé ručníky, zaprášená čistička",
+            "Nízké hlukové izolace - hluk od sousedů, obzvláště v noci"
+          ],
+          "issue_counts": {
+            "Vůně": 0,
+            "Čistota": 1,
+            "Hluk": 1,
+            "Údržba/vybavení": 2,
+            "Komunikace": 1,
+            "Parkování": 0,
+            "Jiné": 1
+          },
+          "review_summary": "Hlavními problémy jsou nefunkční přístupový systém, špatný stav pokojů (plíseň, zatékající umyvadlo, opotřebené matrace) a nedostatečné větrání s nízkými/těžko otvíratelnými okny."
+        },
+        {
+          "name": "Orange Glow (Šilingrovo 47)",
+          "url": "https://www.booking.com/hotel/cz/boutique-city-apartments-br-no-47.cs.html",
+          "score": 7.7,
+          "score_cleanliness": 8.7,
+          "review_count": 316,
+          "error": null,
+          "review_issues": [
+            "Hluk z ulice - nebylo slyšet vlastního slova",
+            "Nedostatečné větrání a vysoká teplota v pokoji",
+            "Tenké peřiny - v noci byla zima",
+            "Chybí informace o sdílené koupelně a kuchyni",
+            "Chybí klimatizace a vybavení (konev, french press, lampička)"
+          ],
+          "issue_counts": {
+            "Vůně": 0,
+            "Čistota": 0,
+            "Hluk": 1,
+            "Údržba/vybavení": 3,
+            "Komunikace": 1,
+            "Parkování": 1,
+            "Jiné": 0
+          },
+          "review_summary": "Hlavními problémy jsou vysoký hluk z ulice, nedostatečné větrání a vybavení, který způsobuje horko. Také chybí jasná komunikace o sdílených prostorech a nedostatečné topení v noci."
+        },
+        {
+          "name": "Old Town Špilberk",
+          "url": "https://www.booking.com/hotel/cz/old-town-apartment-spilberk.cs.html",
+          "score": 8.3,
+          "score_cleanliness": 8.7,
+          "review_count": 115,
+          "error": null,
+          "review_issues": [
+            "Chybějící výtah do 4. patra, problematické pro osoby s kufry nebo těhotné",
+            "Nefunkční sanitární zařízení (protékající WC, rozbitá sprchová hadice, nepříjemná vůně)",
+            "Porušené a chybějící vybavení (utržená baterie, neznačený schod, uvolněná myčka)",
+            "Zbytečně komplikovaný check-in se zpožděnou předání kódu",
+            "Nedostatek základního vybavení (jeden klíč pro 4 osoby, chybějící mýdla a utěrky)"
+          ],
+          "issue_counts": {
+            "Vůnje": 1,
+            "Čistota": 1,
+            "Hluk": 0,
+            "Údržba/vybavení": 3,
+            "Komunikace": 1,
+            "Parkování": 1,
+            "Jiné": 0
+          },
+          "review_summary": "Ubytování trápí závažné problémy s údržbou a vybavením, zejména chybějící výtah do 4. patra, nefunkční sanitární zařízení a porušené vybavení. Komunikace při check-inu je zbytečně komplikovaná."
+        },
+        {
+          "name": "Expo Living 33",
+          "url": "https://www.booking.com/hotel/cz/expo-living-33.cs.html",
+          "score": 8.5,
+          "score_cleanliness": 9.0,
+          "review_count": 1153,
+          "error": null,
+          "review_issues": [
+            "Hluk od ostatních ubytovaných do pozdních nočních hodin",
+            "Nefunkční vybavení (minilednička, televize) a rozbitá světla",
+            "Malý a těsný pokoj pro více osob",
+            "Špatná komunikace a nejasné instrukce k přístupu",
+            "Nízká čistota (ponožky v pokoji z předchozí návštěvy)"
+          ],
+          "issue_counts": {
+            "Vůně": 0,
+            "Čistota": 1,
+            "Hluk": 1,
+            "Údržba/vybavení": 2,
+            "Komunikace": 1,
+            "Parkování": 0,
+            "Jiné": 1
+          },
+          "review_summary": "Hlavní problémy jsou hlučné sousedé v nočních hodinách, nefunkční vybavení (minilednička, televize), malý prostor pokoje a špatná komunikace od majitele. Ubytování není čisté a je drahé vzhledem k chybějící snídani."
+        },
+        {
+          "name": "Expo Dream Veletržní",
+          "url": "https://www.booking.com/hotel/cz/veletrzni-boutique-apartments.cs.html",
+          "score": 7.8,
+          "score_cleanliness": 8.6,
+          "review_count": 613,
+          "error": null,
+          "review_issues": [
+            "Nedostatečně jasné informace o sdíleném bydlení (sdílená koupelna, WC, kuchyňka) uvedené až po objednávce",
+            "Hluk a rušení od spoluobyvatel, který znemožnil spaní",
+            "Chybějící vybavení na pokoji (zrcadlo, stolek se židlí)",
+            "Klíče k vyzvednutí 5 minut chůze od ubytování",
+            "Špatný přístup personálu při řešení problémů (zapomenuté věci bez zpětné vazby)"
+          ],
+          "issue_counts": {
+            "Vůně": 0,
+            "Čistota": 1,
+            "Hluk": 1,
+            "Údržba/vybavení": 1,
+            "Komunikace": 2,
+            "Parkování": 0,
+            "Jiné": 0
+          },
+          "review_summary": "Hlavní problémy jsou nedostatečná informovanost o sdíleném charakteru ubytování a hluk od spoluobyvatel, který znemožnil spaní."
+        },
+        {
+          "name": "Botanica by Goodnite",
+          "url": "https://www.booking.com/hotel/cz/botanica-by-goodnite-cz.cs.html",
+          "score": 8.7,
+          "score_cleanliness": 9.2,
+          "review_count": 1333,
+          "error": null,
+          "review_issues": [
+            "Hluk z chodby a vchodu",
+            "Chybějící české TV programy",
+            "Nejasná komunikace o bezplatném minibaru"
+          ],
+          "issue_counts": {
+            "Vůně": 0,
+            "Čistota": 0,
+            "Hluk": 1,
+            "Údržba/vybavení": 2,
+            "Komunikace": 1,
+            "Parkování": 0,
+            "Jiné": 0
+          },
+          "review_summary": "Hlavními problémy byly hluk z chodby a nedostatečná informace o bezplatném minibaru. Také chyběla možnost českých TV programů."
+        },
+        {
+          "name": "Riverside by Goodnite",
+          "url": "https://www.booking.com/hotel/cz/riverside-by-goodnite.cs.html",
+          "score": 8.5,
+          "score_cleanliness": 9.0,
+          "review_count": 1954,
+          "error": null,
+          "review_issues": [
+            "Velmi malý pokoj a koupelna, nevhodný pro více zavazadel",
+            "Toaleta na chodbě oddělená od koupelny",
+            "Nedostatek věšáků na oblečení a kabáty",
+            "Neregulovaný radiátor umístěný vedle postele",
+            "Drobné problémy s čistotou (chlupy na peřině)"
+          ],
+          "issue_counts": {
+            "Vůně": 0,
+            "Čistota": 1,
+            "Hluk": 0,
+            "Údržba/vybavení": 4,
+            "Komunikace": 0,
+            "Parkování": 0,
+            "Jiné": 0
+          },
+          "review_summary": "Hosté si stěžují především na velmi malý pokoj a koupelnu, nepohodlné umístění toalety na chodbě oddělené od koupelny, nedostatek místa na zavěšení oděvů a nedostatečné vybavení."
+        },
+        {
+          "name": "Penzion u Libušky",
+          "url": "https://www.booking.com/hotel/cz/penzion-u-libusky-29-brno-living-cz.cs.html",
+          "score": 8.0,
+          "score_cleanliness": 8.5,
+          "review_count": 1662,
+          "error": null,
+          "review_issues": [
+            "Vysoká hlučnost - tenké stěny, chrápání ze sousedního pokoje, rušná silnice, kostel odbíjející od 5 ráno",
+            "Hluk z okolí - dupání z bytu nad pokojem až do 11 večer a od 6 ráno",
+            "Nefunkční vybavení - protékající špunt do vany, chybí varná konvice",
+            "Příkré schody v apartmánu - nevhodné pro malé děti a starší osoby",
+            "Pokoj obtížně větratelný - nelze otevřít okna kvůli hluku z ulice"
+          ],
+          "issue_counts": {
+            "Vůně": 0,
+            "Čistota": 0,
+            "Hluk": 3,
+            "Údržba/vybavení": 2,
+            "Komunikace": 0,
+            "Parkování": 0,
+            "Jiné": 1
+          },
+          "review_summary": "Penzion trápí vooral vysoká hlučnost z okolí a sousedství spolu s problémy údržby vybavení. Tenké stěny a nepříznivá poloha (rušná silnice, kostel) znehodnocují jinak pěkné ubytování."
+        },
+        {
+          "name": "Sky Apartments Vlhká",
+          "url": "https://www.booking.com/hotel/cz/modern-panorama-residence.cs.html",
+          "score": 8.8,
+          "score_cleanliness": 9.0,
+          "review_count": 27,
+          "error": null,
+          "review_issues": [
+            "Chybí základní kuchyňské náčiní (hrnek, panvica, větší hrnec)",
+            "Komplikovaný a nejasný způsob vyzvednutí klíčů",
+            "Chybí kávové kapsle k přiloženému kávovaru",
+            "Lokalita není centrální, hůře se orientuje",
+            "Dlouhá doba vystavení faktury (měsíc)"
+          ],
+          "issue_counts": {
+            "Vůně": 0,
+            "Čistota": 0,
+            "Hluk": 0,
+            "Údržba/vybavení": 3,
+            "Komunikace": 1,
+            "Parkování": 0,
+            "Jiné": 1
+          },
+          "review_summary": "Hlavní problémy se týkají nedostatečného vybavení kuchyně, zejména chybějících hrnků a nádobí, a nejasného procesu vyzvednutí klíčů. Hosté si také stěžují na suboptimální lokalitu a administrativní problémy."
+        }
+      ]
     }
   ],
   "reviews_archive": {
@@ -13724,6 +14101,30 @@
           "negative": "Bohužel u TV nebyla možnost českých programů.",
           "positive": "Útulný hotel plný květin, příjemné prostředí, výborná snídaně. Mini-bar na pokoji zdarma.",
           "date": "2026-11"
+        },
+        {
+          "score": 10.0,
+          "negative": null,
+          "positive": "Skvela lokalita blizko Mendelova namesti, krasny a cisty hotel s vkusnymi motivy kvetin v pokojich i na chodbach. Fantasticky pohodlna postel, horka sprcha, cisty pokoj. Velmi mila a ochotna recepcni. Bohata snidane a dobra kava. Minibar zdarma byl milym prekvapenim. Svuj pobyt jsem si opravdu uzila.",
+          "date": "2026-11"
+        },
+        {
+          "score": 10.0,
+          "negative": "V televizi fungoval Netflix jen",
+          "positive": "Poloha a vstřícnost",
+          "date": "2026-11"
+        },
+        {
+          "score": 10.0,
+          "negative": null,
+          "positive": "Milá slečna na recepci ,Karolína .",
+          "date": "2026-11"
+        },
+        {
+          "score": 10.0,
+          "negative": null,
+          "positive": "Vše bylo v naprostém pořádku. Jako doma.",
+          "date": "2026-11"
         }
       ]
     },
@@ -14279,6 +14680,18 @@
           "negative": "Velmi malý pokoj a koupelna. Postel byla vedle radiatoru který nešel regulovat.Neměly jsme si kam dát kufry takže dva kufry na zemi a v noci překážková dráha na WC které bylo na chodbě.Na WC žádný háček na ručník.Pokoj by byl ideální jako jednolůžkový.",
           "positive": "Čisté,voňavé ubytování.",
           "date": "2026-11"
+        },
+        {
+          "score": 9.0,
+          "negative": null,
+          "positive": "Velmi příjemný ,čistý hotel s velice příjemným personálem. Působí pohodově a klidně. Parkování ve dvoře za poplatek, nebo na ulici o víkendech zdarma. Byli jsme spokojeni.",
+          "date": "2026-11"
+        },
+        {
+          "score": 8.0,
+          "negative": "Lukáš\nČeská republika\nDvoulůžkový pokoj s manželskou postelí nebo oddělenými postelemi a vlastní koupelnou mimo pokoj\n1 noc · listopad 2026\nPár\nHodnocení zanecháno: 28. listopadu 2026\nVelmi dobré\nHodnocení 8,0\n8,0\nVše\nUžitečné\nNeužitečné",
+          "positive": null,
+          "date": "2026-11"
         }
       ]
     },
@@ -14534,6 +14947,12 @@
           "score": 9.0,
           "negative": "možnost puštění TV, nutno aktivovat Netflix přes vzdálenou recepci",
           "positive": null,
+          "date": "2026-11"
+        },
+        {
+          "score": 9.0,
+          "negative": null,
+          "positive": "snídaně předčila moje očekávání, za málo peněz opravdu velmi hezká, bohatá snídaně a to i teplé speciality, ochotný personál, snídaně velmi hezké překvapení",
           "date": "2026-11"
         }
       ]
@@ -14801,6 +15220,18 @@
           "score": 9.0,
           "negative": "I když jste jen na jednu noc, postrádám alespoň klasický hrnek na čaj nebo větší kávu. Je vám k dispozici čaj, ale pokud ho nechcete pít z hrnečku na espresso nebo z půllitrové sklenice, tak nemáte šanci",
           "positive": "Ubytování bylo kousek od centra, na jednu noc plné dostačující. Za mě výhodou byly rolety v oknech, mame rádi tmu na noc. Oceňuji self check in. Parkování přímo před domem",
+          "date": "2026-11"
+        },
+        {
+          "score": 9.0,
+          "negative": "Nem volt egyetlen kàvèkapszula sem a kapszulàs kàvèfőzőhöz, csak őrölt kàvè, ami csalòdàst okozott.😒",
+          "positive": "Tisztasàg, design.",
+          "date": "2026-11"
+        },
+        {
+          "score": 9.0,
+          "negative": "Ešte som nezažil, aby vystavenie faktúry trvalo mesiac. V prípade tohto ubytovania sa mi to stalo.. Ale ako zvyknem hovoriť, všetko v živote je raz prvýkrát.",
+          "positive": "Nový moderný čistý útulnÿ apartmán, podľa domácich a taxikárov zrovna v nie veľmi populárnej lokalite. Ubytovanie je dobre vybavené všetkým čo potrebujete. Postele sú pohodlné, spali sme dobre. Keď ste na jednu noc viac priestoru nepotrebujete. My sme boli spokojní.",
           "date": "2026-11"
         }
       ]
